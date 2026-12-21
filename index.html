@@ -4,32 +4,34 @@
 <head>
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<title>GitHub User Finder</title>
+	<title>country finder app</title>
 	<link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 	<div class="container">
 		<header>
-			<div class="logo">🐙</div>
+			<div class="logo">🌍</div>
 
 			<button id="themeToggle" class="theme-toggle" type="button">
 				Light Mode
 			</button>
 
-			<h1 id="title">GitHub <span>User Finder</span></h1>
+			<h1 id="title">Country <span>finder app</span></h1>
 			<p class="subtitle">
-				Discover GitHub developers, explore their profiles and find amazing
-				projects.
-			</p>
+				Discover all country information freely in one app
+				</p>
 		</header>
 
 		<form id="searchForm" class="search-form">
-			<input type="text" placeholder="Search GitHub username..." id="username" required>
+			<input type="text" placeholder="Enter country code (e.g. ET)" id="countryInput" required>
 
-			<button type="submit">Search →</button>
+			<button type="submit" id="searchBtn">Search →</button>
 		</form>
+    <p id="status"></p>
+    <div id="result"></div>
 	</div>
+	<script src="script.js"></script>
 </body>
 
 </html>

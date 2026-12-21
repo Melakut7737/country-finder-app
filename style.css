@@ -1,3 +1,4 @@
+
 @import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap");
 
 :root {
@@ -19,6 +20,7 @@
 }
 
 /* LIGHT THEME */
+
 body.light-theme {
 	--bg: #f5f7fb;
 	--surface: #ffffff;
@@ -31,9 +33,14 @@ body.light-theme {
 	--purple: #8250df;
 }
 
+/* BODY */
+
 body {
+	min-height: 100vh;
+	padding: 50px 20px;
+	font-family: "Inter", sans-serif;
 	background:
-		radial-gradient(circle at 50% 0%, rgba(88, 166, 255, 0.12), transparent 45%),
+		radial-gradient(circle at 50% 0%, rgba(0, 213, 255, 0.12), transparent 45%),
 		var(--bg);
 	color: var(--text);
 	transition:
@@ -41,16 +48,17 @@ body {
 		color 0.3s ease;
 }
 
-/* Smooth theme transitions */
-.user-card,
+/* SMOOTH TRANSITIONS */
+
+.country-card,
 .search-form,
 .search-form input,
-.user-card a,
 .theme-toggle {
 	transition: all 0.3s ease;
 }
 
-/* Theme toggle button */
+/* THEME TOGGLE */
+
 .theme-toggle {
 	display: block;
 	margin: 0 auto 25px;
@@ -69,8 +77,9 @@ body {
 	transform: translateY(-2px);
 }
 
-/* Light theme profile card */
-body.light-theme .user-card {
+/* LIGHT THEME ELEMENTS */
+
+body.light-theme .country-card {
 	background: linear-gradient(145deg, #ffffff, #f0f4f9);
 	border-color: var(--border);
 }
@@ -79,19 +88,14 @@ body.light-theme .search-form {
 	background: var(--surface);
 }
 
-body.light-theme .user-card a {
-	background: #e9eef5;
-	color: var(--accent);
-}
-
-/* Main container */
+/* MAIN CONTAINER */
 
 .container {
 	max-width: 850px;
 	margin: auto;
 }
 
-/* Header */
+/* HEADER */
 
 header {
 	text-align: center;
@@ -113,6 +117,7 @@ h1 {
 h1 span {
 	background: linear-gradient(90deg, #58a6ff, #bc8cff);
 	-webkit-background-clip: text;
+	background-clip: text;
 	color: transparent;
 }
 
@@ -122,7 +127,7 @@ h1 span {
 	line-height: 1.6;
 }
 
-/* Search */
+/* SEARCH FORM */
 
 .search-form {
 	display: flex;
@@ -179,7 +184,7 @@ h1 span {
 	transform: scale(0.97);
 }
 
-/* Status messages */
+/* STATUS MESSAGES */
 
 #status {
 	text-align: center;
@@ -189,9 +194,9 @@ h1 span {
 	line-height: 1.6;
 }
 
-/* Profile card */
+/* COUNTRY CARD */
 
-.user-card {
+.country-card {
 	background: linear-gradient(145deg, #1c2330, #161b22);
 	border: 1px solid var(--border);
 	border-radius: 22px;
@@ -203,57 +208,42 @@ h1 span {
 		border-color 0.3s;
 }
 
-.user-card:hover {
+.country-card:hover {
 	transform: translateY(-5px);
 	border-color: var(--accent);
 }
 
-/* Avatar */
+/* COUNTRY FLAG */
 
-.user-card img {
-	width: 125px;
-	height: 125px;
+.country-card img {
+	width: 100%;
+	max-width: 220px;
+	height: 140px;
 	object-fit: cover;
-	border-radius: 50%;
-	border: 4px solid var(--border);
+	border-radius: 12px;
+	border: 1px solid var(--border);
 	margin-bottom: 20px;
 	box-shadow: 0 0 25px rgba(88, 166, 255, 0.15);
 }
 
-/* Profile information */
+/* COUNTRY INFORMATION */
 
-.user-card h2 {
+.country-card h2 {
 	font-size: 26px;
-	margin-bottom: 8px;
+	margin-bottom: 15px;
 }
 
-.user-card p {
+.country-card p {
 	color: var(--muted);
 	line-height: 1.7;
 	margin: 8px 0;
 }
 
-/* Profile link */
-
-.user-card a {
-	display: inline-block;
-	margin-top: 22px;
-	padding: 13px 22px;
-	background: var(--surface-light);
-	border: 1px solid var(--border);
-	border-radius: 10px;
-	color: var(--accent);
-	text-decoration: none;
-	font-weight: 600;
-	transition: 0.3s;
+.country-card strong {
+	color: var(--text);
 }
 
-.user-card a:hover {
-	background: var(--accent);
-	color: #0d1117;
-}
-
-/* Animation */
+/* ANIMATION */
 
 @keyframes fadeIn {
 	from {
@@ -267,7 +257,7 @@ h1 span {
 	}
 }
 
-/* Mobile responsiveness */
+/* MOBILE RESPONSIVENESS */
 
 @media (max-width: 600px) {
 	body {
@@ -282,7 +272,7 @@ h1 span {
 		width: 100%;
 	}
 
-	.user-card {
+	.country-card {
 		padding: 25px 18px;
 	}
 }
